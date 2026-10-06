@@ -1,0 +1,30 @@
+src/cli/CliDataService.ts
+  s_3a4f6f532b0377::t_dfc219453ff034 56-60,957-962,964-969
+  s_3a4f6f532b0377::t_138b825ded2b9a 1200-1202,1219-1221
+  s_3a4f6f532b0377::t_570ce6b31bc212 1205,1224
+src/git/GitUtils.ts
+  s_3a4f6f532b0377::t_d8b24babdd8c81 1,6-7,12,16,26,54
+  s_3a4f6f532b0377::t_138b825ded2b9a 8-11,14
+src/cli/SqliteReader.ts
+  s_3a4f6f532b0377::t_570ce6b31bc212 39
+src/authorship/WorkingLogTracker.ts
+  s_3a4f6f532b0377::t_570ce6b31bc212 248
+src/cli/CliHealth.ts
+  s_3a4f6f532b0377::t_570ce6b31bc212 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4181bd67acb058cb14d305a6cdad3e5ad44836ab",
+  "prompts": {},
+  "sessions": {
+    "s_3a4f6f532b0377": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3b0c8cfd-dcaa-42cd-9afc-8ab6a348ff12",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "muhammet.aktas <muhammet@oobeya.io>"
+    }
+  }
+}
